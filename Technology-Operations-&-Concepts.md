@@ -1,3 +1,5 @@
+# The student understands technology concepts, systems, and operations as they apply to computer science. 
+
 The student is expected to: 
 
 (A)  demonstrate knowledge of the basic computer components, including a central processing unit (CPU), storage, and input/output devices;
