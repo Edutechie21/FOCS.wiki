@@ -8,4 +8,4 @@ The student is expected to:
 
 (C)  publish information in a variety of ways such as print, monitor display, web pages, and video.
 
-[Communication & Collaboration](The student is expected to:   (A)  seek and respond to advice from peers and professionals in evaluating problem solutions;  (B)  debug and solve problems using reference materials and effective strategies; and  (C)  publish information in a variety of ways such as print, monitor display, web pages, and video.)
+[Communication & Collaboration](https://sites.google.com/delvalle-isd.org/focstek/knowledge-skills/communications-collaboration?authuser=0)
